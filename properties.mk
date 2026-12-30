@@ -63,6 +63,12 @@ endif
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.lmk.kill_heaviest_task=true
 
+# Without PSI, vmpressure alone kills visible apps while the page cache is large
+ifneq ($(filter $(TARGET_TEGRA_KERNEL), 3.4 3.10),)
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.lmk.use_minfree_levels=true
+endif
+
 # USB
 ifneq ($(filter $(TARGET_TEGRA_KERNEL), 3.4 3.10),)
 PRODUCT_PROPERTY_OVERRIDES += \
