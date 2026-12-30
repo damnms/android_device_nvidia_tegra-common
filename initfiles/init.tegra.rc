@@ -8,7 +8,6 @@
 
 import /vendor/etc/init/hw/init.nv_dev_board.usb.rc
 import /vendor/etc/init/hw/init.xusb.configfs.usb.rc
-import /vendor/etc/init/hw/init.sata.configs.rc
 import /vendor/etc/init/hw/init.${ro.boot.modem}.rc
 import /vendor/etc/init/hw/init.comms.rc
 

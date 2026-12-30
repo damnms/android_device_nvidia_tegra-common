@@ -52,7 +52,6 @@ PRODUCT_PACKAGES += \
     init.none.rc \
     init.nv_dev_board.usb.rc \
     init.recovery.usb.rc \
-    init.sata.configs.rc \
     init.tegra.rc \
     init.tegra_emmc.rc \
     init.tegra_sata.rc \
